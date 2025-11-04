@@ -161,10 +161,10 @@ const TalesFramesSection: React.FC = () => {
   };
 
   return (
-    <section 
+    <section
       ref={sectionRef}
-      className="relative w-full bg-[#FFFBF1] overflow-hidden" 
-      style={{ height: '120vh' }}
+      className="relative w-full bg-[#FFFBF1] overflow-hidden"
+      style={{ height: '85vh' }}
     >
       {/* Background patterns remain the same */}
       <div 
@@ -196,8 +196,8 @@ const TalesFramesSection: React.FC = () => {
       />
       
       {/* Title */}
-      <div className="relative z-10 flex justify-center pt-24">
-        <h2 
+      <div className="relative z-10 flex justify-center pt-24 mb-8">
+        <h2
           style={{
             fontFamily: 'Cinzel Decorative',
             fontWeight: 400,
@@ -211,14 +211,14 @@ const TalesFramesSection: React.FC = () => {
           Tales Told in Timeless Frames
         </h2>
       </div>
-      
+
       {/* TRUE INFINITE CAROUSEL - NO RESETS */}
-      <div 
+      <div
         ref={carouselRef}
-        className="absolute z-10 flex items-start gap-3 sm:gap-4 lg:gap-6 select-none pt-24"
-        style={{ 
+        className="absolute z-10 flex items-start gap-3 sm:gap-4 lg:gap-6 select-none"
+        style={{
           left: '50%',
-          top: '58%',
+          top: '68%',
           transform: getTransform(),
           transition: isVisible && !isDragging && !startMarquee ? 'transform 1500ms ease-out' : 'none',
           cursor: isDragging ? 'grabbing' : 'grab',

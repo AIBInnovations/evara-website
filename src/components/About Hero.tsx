@@ -25,33 +25,33 @@ export default function AboutHero() {
 
       // Animation sequence
       tl
-        // Pause to let everything settle beautifully
-        .to({}, { duration: 2 })
-        
+        // Quick initial pause
+        .to({}, { duration: 0.5 })
+
         // THE MAGIC TRANSFORMATION
         // Strip slides out from right to left
         .to(stripRef.current, {
           x: "100vw",
-          duration: 2.5,
+          duration: 1.8,
           ease: "power2.inOut"
         })
-        
+
         // Simultaneously - center image expands to fill entire background
         .to(centerImageRef.current, {
-          scale: 2.8,
+          scale: 1,
           width: '100%',
           height: '100%',
-          duration: 2.5,
+          duration: 1.8,
           ease: "power2.inOut",
           transformOrigin: "center center"
-        }, "-=2.5")
-        
+        }, "-=1.8")
+
         // Once transformation is complete - text appears
         .to(textRef.current, {
           opacity: 1,
           scale: 1,
           y: 0,
-          duration: 1.5,
+          duration: 1,
           ease: "back.out(1.7)"
         }, "-=0.3");
     };
@@ -104,7 +104,7 @@ export default function AboutHero() {
             }}
           >
             <img 
-              src="/abouthero.png" 
+              src="/serviceherobg.png" 
               alt="About Us" 
               className="w-full h-full bg-cover bg-center bg-no-repeat overflow-hidden"
               style={{

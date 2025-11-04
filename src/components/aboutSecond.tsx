@@ -276,7 +276,7 @@ export default function AboutSecond() {
 
           {/* Center Content */}
           <div className="flex-1 text-center relative min-w-0 flex flex-col items-center">
-            <p ref={taglineRef} className='font-lora text-xl text-[#BB7F2557] mb-4'>Welcome to Evara</p>
+            <p ref={taglineRef} className='font-lora text-xl text-[#BB7F25] mb-4'>Welcome to Evara</p>
 
             <h2 ref={headingRef} className="font-cinzel-decorative text-4xl text-[#00223F] mb-8 w-full">
               <span className="block">Where Every Love Story</span>

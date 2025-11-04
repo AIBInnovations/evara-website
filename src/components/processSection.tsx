@@ -203,7 +203,7 @@ export function WeddingTimelineDemo() {
             {processSteps.map((step, index) => (
               <div
                 key={index}
-                className="flex justify-start md:gap-8 h-[48vh] mb-4"
+                className="flex justify-start md:gap-8 h-[40vh] mb-4"
               >
                 {/* Sticky Content */}
                 <div className="sticky flex flex-col md:flex-row z-40 items-start top-16 self-start max-w-xs lg:max-w-lg md:w-full h-fit">
@@ -232,8 +232,8 @@ export function WeddingTimelineDemo() {
                       transition={{ duration: 0.6, delay: 0.2 }}
                       viewport={{ once: true, amount: 0.8 }}
                     >
-                      <motion.div 
-                        className="text-6xl font-medium tracking-[-0.1em] text-[#BB7F25] mb-4 font-cinzel-decorative"
+                      <motion.div
+                        className="text-6xl font-medium tracking-[-0.1em] text-[#BB7F25] mb-4 font-cinzel"
                         initial={{ scale: 0.8, opacity: 0 }}
                         whileInView={{ scale: 1, opacity: 1 }}
                         transition={{ duration: 0.5, delay: 0.5 }}
@@ -264,7 +264,7 @@ export function WeddingTimelineDemo() {
 
                   {/* Mobile Content */}
                   <div className="md:hidden block mb-8 absolute top-16 pl-20">
-                    <div className="text-4xl font-bold text-amber-600 mb-4 font-cinzel-decorative">
+                    <div className="text-4xl font-bold text-amber-600 mb-4 font-cinzel">
                       {step.number}
                     </div>
                     <h3 className="text-xl font-cinzel font-bold text-amber-900 mb-4 tracking-wide">

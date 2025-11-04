@@ -23,25 +23,25 @@ export default function Hero() {
   }, []);
 
   return (
-    <section 
-      id="home" 
+    <section
+      id="home"
       className={`relative bg-[#FFFBF1] overflow-hidden transition-all duration-1000 ease-out ${
-        isLoaded 
-          ? 'pt-20' 
+        isLoaded
+          ? 'pt-20'
           : 'min-h-screen mt-0 fixed inset-0 z-40'
       }`}
     >
       {/* Container with proper margins */}
       <div className={`relative w-full transition-all duration-[1500ms] ease-out ${
-        isLoaded 
-          ? 'px-7 pb-7' 
+        isLoaded
+          ? 'px-7 pb-7'
           : 'px-0 pb-0'
       }`}>
         {/* Background Image Container with animated positioning */}
-        <div 
+        <div
           className={`relative bg-cover bg-center bg-no-repeat overflow-hidden transition-all duration-[1500ms] ease-out ${
-            isLoaded 
-              ? 'h-[calc(100vh-5rem-1.75rem)] w-full ' 
+            isLoaded
+              ? 'h-[calc(100vh-5rem-1.75rem)] w-full '
               : 'min-h-screen w-screen h-screen fixed inset-0 z-30 rounded-none'
           }`}
           style={{
@@ -66,10 +66,10 @@ export default function Hero() {
           <div className="relative z-10 flex items-center justify-center h-full px-6 sm:px-8 lg:px-12 pointer-events-none">
             <div className="text-center max-w-4xl">
               {/* Main Heading with slide-up animation */}
-              <h1 
+              <h1
                 className={`font-cinzel mb-4 sm:mb-12 text-center text-[#FDD894] leading-[96%] tracking-[-0.07em] transition-all duration-1000 ease-out ${
-                  showContent 
-                    ? 'opacity-100 transform translate-y-0' 
+                  showContent
+                    ? 'opacity-100 transform translate-y-0'
                     : 'opacity-0 transform translate-y-12'
                 }`}
                 style={{
@@ -91,10 +91,10 @@ export default function Hero() {
               </h1>
 
               {/* Call to Action Button with delayed slide-up */}
-              <div 
+              <div
                 className={`flex justify-center transition-all duration-1000 ease-out pointer-events-auto ${
-                  showContent 
-                    ? 'opacity-100 transform translate-y-0' 
+                  showContent
+                    ? 'opacity-100 transform translate-y-0'
                     : 'opacity-0 transform translate-y-8'
                 }`}
                 style={{

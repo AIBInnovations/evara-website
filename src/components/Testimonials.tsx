@@ -45,7 +45,7 @@ const TestimonialsSection: React.FC = () => {
   };
 
   return (
-    <section className="relative w-full bg-[#FFFBF1] overflow-hidden" style={{ minHeight: '120vh' }}>
+    <section className="relative w-full bg-[#FFFBF1] overflow-hidden" style={{ minHeight: '100vh' }}>
       
       {/* Title */}
       <div className="relative z-10 flex justify-center pt-16 pb-8">

@@ -41,11 +41,6 @@ const RoyalLegacySection: React.FC = () => {
         gsap.set(titleEl, { y: -80, color: '#9CA3AF', textShadow: '2px 0px 0px rgba(156,163,175,0.14)' });
         gsap.set(descEl, { y: 60, color: '#9CA3AF' });
         gsap.set(btnWrap, { y: 40, scale: 0.9 });
-        gsap.set(btnEl, { 
-          background: 'transparent',
-          color: '#FDD894',
-          borderColor: '#FDD894'
-        });
 
         // Master timeline - synchronized animations
         const tl = gsap.timeline({
@@ -70,11 +65,6 @@ const RoyalLegacySection: React.FC = () => {
             gsap.set(titleEl, { y: -80, color: '#9CA3AF', textShadow: '2px 0px 0px rgba(156,163,175,0.14)' });
             gsap.set(descEl, { y: 60, color: '#9CA3AF' });
             gsap.set(btnWrap, { y: 40, scale: 0.9 });
-            gsap.set(btnEl, { 
-              background: 'transparent',
-              color: '#FDD894',
-              borderColor: '#FDD894'
-            });
           }
         });
 
@@ -105,20 +95,13 @@ const RoyalLegacySection: React.FC = () => {
           duration: 1 
         }, 'start+=0.2');
 
-        tl.to(btnWrap, { 
-          opacity: 1, 
-          y: 0, 
+        tl.to(btnWrap, {
+          opacity: 1,
+          y: 0,
           scale: 1,
           ease: 'back.out(1)',
-          duration: 1 
+          duration: 1
         }, 'start+=0.2');
-
-        tl.to(btnEl, { 
-          background: 'transparent',
-          color: '#FDD894',
-          borderColor: '#FDD894',
-          duration: 1 
-        }, 'start+=0.4');
 
         // Phase B: Optional settling phase (1 -> 3)
         tl.addLabel('mid', 1);
@@ -244,21 +227,14 @@ const RoyalLegacySection: React.FC = () => {
 
         <div ref={btnWrapRef} className="pt-4">
           <Link to="/contact">
-  <button
-    ref={btnElRef}
-    className="relative px-12 py-4 font-medium text-lg font-roboto border-4 border-double transition-all duration-300 overflow-hidden group"
-    style={{
-      borderColor: '#FDD894',
-      color: '#FDD894',
-      background: 'transparent',
-    }}
-  >
-    <span className="relative z-10 group-hover:text-[#00223F] transition-colors duration-300">
-      Book Consultation
-    </span>
-    <span className="absolute inset-0 bg-[#FDD894] scale-x-0 group-hover:scale-x-100 transition-transform duration-500 ease-out origin-left" />
-  </button>
-</Link>
+            <button
+              ref={btnElRef}
+              className="font-cinzel group relative overflow-hidden bg-transparent border-b-2 border-[#FDD894] text-[#FDD894] py-2 px-2 font-medium text-lg transition-all duration-300 hover:text-black hover:px-4 rounded-sm"
+            >
+              <span className="relative z-10 font-cinzel transition-colors duration-300">Book Consultation</span>
+              <div className="absolute px-4 inset-0 bg-[#FDD894] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-center z-0"></div>
+            </button>
+          </Link>
         </div>
       </div>
     </section>

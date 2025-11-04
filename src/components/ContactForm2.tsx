@@ -50,19 +50,17 @@ const ContactForm2 = () => {
       <div className="max-w-7xl mx-auto relative z-10">
         {/* Header Section */}
         <div className="mb-12">
-          <p className="text-[#D19E66] text-lg font-normal tracking-[10%] uppercase" 
-             style={{ 
-               fontFamily: 'Lora, serif', 
-               fontSize: '14.21px', 
+          <p className="text-[#BB7F25] text-lg font-lora font-normal tracking-[10%] uppercase"
+             style={{
+               fontSize: '14.21px',
                lineHeight: '160%',
                fontWeight: '400'
              }}>
             Get In Touch
           </p>
-          <h1 className="text-[#00223F] font-normal tracking-wide" 
-              style={{ 
-                fontFamily: 'Cinzel Decorative, serif', 
-                fontSize: '56.84px', 
+          <h1 className="text-[#00223F] font-cinzel-decorative font-normal tracking-wide"
+              style={{
+                fontSize: '56.84px',
                 lineHeight: '110%',
                 fontWeight: '400'
               }}>
@@ -91,8 +89,8 @@ const ContactForm2 = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {/* Office Section */}
               <div>
-                <h3 className="text-[#FDD894] text-xl font-lora mb-4">Office</h3>
-                <div className="space-y-1 text-[#00223F]">
+                <h3 className="text-[#BB7F25] text-2xl font-cinzel mb-4 font-semibold">Office</h3>
+                <div className="space-y-2 text-[#00223F] font-roboto text-base">
                   <p>Boutique Bloom, 123 Petal Lane,</p>
                   <p>Floral City, FL 54321, USA</p>
                 </div>
@@ -100,8 +98,8 @@ const ContactForm2 = () => {
 
               {/* Email Section */}
               <div>
-                <h3 className="text-[#FDD894] text-xl font-lora mb-4">E-mail</h3>
-                <div className="space-y-1 text-[#00223F]">
+                <h3 className="text-[#BB7F25] text-2xl font-cinzel mb-4 font-semibold">E-mail</h3>
+                <div className="space-y-2 text-[#00223F] font-roboto text-base">
                   <p>abc@gmail.com</p>
                   <p>bcd@gmail2.com</p>
                 </div>
@@ -110,8 +108,8 @@ const ContactForm2 = () => {
 
             {/* Second Row - Call Section */}
             <div>
-              <h3 className="text-[#FDD894] text-xl font-lora mb-4">Call</h3>
-              <div className="space-y-1 text-[#00223F]">
+              <h3 className="text-[#BB7F25] text-2xl font-cinzel mb-4 font-semibold">Call</h3>
+              <div className="space-y-2 text-[#00223F] font-roboto text-base">
                 <p>+91 9630000080</p>
                 <p>+91 9926446622</p>
               </div>
@@ -128,7 +126,7 @@ const ContactForm2 = () => {
                     placeholder="First Name"
                     value={formData.firstName}
                     onChange={handleInputChange}
-                    className="w-full bg-transparent border-b border-gray-300 text-[#00223F] placeholder-gray-500 py-3 text-sm focus:outline-none focus:border-[#2D1B69] transition-colors font-roboto"
+                    className="w-full bg-transparent border-b border-[#BB7F25] text-[#00223F] placeholder-[#BB7F25] placeholder-opacity-60 py-3 text-sm focus:outline-none focus:border-[#BB7F25] transition-colors font-roboto"
                   />
                 </div>
                 <div>
@@ -138,7 +136,7 @@ const ContactForm2 = () => {
                     placeholder="Last Name"
                     value={formData.lastName}
                     onChange={handleInputChange}
-                    className="w-full bg-transparent border-b border-gray-300 text-[#00223F] placeholder-gray-500 py-3 text-sm focus:outline-none focus:border-[#2D1B69] transition-colors font-roboto"
+                    className="w-full bg-transparent border-b border-[#BB7F25] text-[#00223F] placeholder-[#BB7F25] placeholder-opacity-60 py-3 text-sm focus:outline-none focus:border-[#BB7F25] transition-colors font-roboto"
                   />
                 </div>
               </div>
@@ -152,7 +150,7 @@ const ContactForm2 = () => {
                     placeholder="Phone"
                     value={formData.phone}
                     onChange={handleInputChange}
-                    className="w-full bg-transparent border-b border-gray-300 text-[#00223F] placeholder-gray-500 py-3 text-sm focus:outline-none focus:border-[#2D1B69] transition-colors font-roboto"
+                    className="w-full bg-transparent border-b border-[#BB7F25] text-[#00223F] placeholder-[#BB7F25] placeholder-opacity-60 py-3 text-sm focus:outline-none focus:border-[#BB7F25] transition-colors font-roboto"
                   />
                 </div>
                 <div>
@@ -162,7 +160,7 @@ const ContactForm2 = () => {
                     placeholder="Email"
                     value={formData.email}
                     onChange={handleInputChange}
-                    className="w-full bg-transparent border-b border-gray-300 text-[#00223F] placeholder-gray-500 py-3 text-sm focus:outline-none focus:border-[#2D1B69] transition-colors font-roboto"
+                    className="w-full bg-transparent border-b border-[#BB7F25] text-[#00223F] placeholder-[#BB7F25] placeholder-opacity-60 py-3 text-sm focus:outline-none focus:border-[#BB7F25] transition-colors font-roboto"
                   />
                 </div>
               </div>
@@ -175,7 +173,7 @@ const ContactForm2 = () => {
                   placeholder="Type of Service"
                   value={formData.typeOfService}
                   onChange={handleInputChange}
-                  className="w-full bg-transparent border-b border-gray-300 text-[#00223F] placeholder-gray-500 py-3 text-sm focus:outline-none focus:border-[#2D1B69] transition-colors font-roboto"
+                  className="w-full bg-transparent border-b border-[#BB7F25] text-[#00223F] placeholder-[#BB7F25] placeholder-opacity-60 py-3 text-sm focus:outline-none focus:border-[#BB7F25] transition-colors font-roboto"
                 />
               </div>
 
@@ -184,7 +182,7 @@ const ContactForm2 = () => {
                 <button
                   type="button"
                   onClick={handleSubmit}
-                  className="bg-transparent border border-[#D4B08A] text-[#D4B08A] px-8 py-3 text-sm hover:bg-[#D4B08A] hover:text-white transition-all duration-300 font-lora tracking-wide rounded-full"
+                  className="bg-transparent border border-[#BB7F25] text-[#BB7F25] px-8 py-3 text-sm hover:bg-[#BB7F25] hover:text-[#FFFBF1] transition-all duration-300 font-cinzel tracking-wide rounded-full"
                 >
                   Submit →
                 </button>

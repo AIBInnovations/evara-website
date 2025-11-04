@@ -64,9 +64,9 @@ export default function About() {
         scrollTriggerInstance = ScrollTrigger.create({
           trigger: section,
           start: 'clamp(top top)',
-          end: '+=100%',
+          end: '+=150%',
           pin: true,
-          scrub: 1,
+          scrub: 2,
           anticipatePin: 1,
           invalidateOnRefresh: true,
           id: 'about-section-trigger',
@@ -79,47 +79,47 @@ export default function About() {
         });
 
         tl.addLabel('start', 0);
-        
+
         tl.to(leftImg, {
           x: 0,
-          duration: 0.8,
-          ease: 'power1.inOut'
+          duration: 1.5,
+          ease: 'power2.out'
         }, 'start');
 
         tl.to(rightImg, {
           x: 0,
-          duration: 0.8,
-          ease: 'power1.inOut'
+          duration: 1.5,
+          ease: 'power2.out'
         }, 'start');
 
         // Start text animations earlier - at 30% of the image animation
-        tl.addLabel('textStart', 0.01);
-        
+        tl.addLabel('textStart', 0.4);
+
         tl.to(tagline, {
           opacity: 1,
-          duration: 0.3,
-          ease: 'power1.inOut'
+          duration: 0.6,
+          ease: 'power2.out'
         }, 'textStart');
 
         tl.to(heading, {
           opacity: 1,
-          duration: 0.3,
-          ease: 'power1.inOut'
-        }, 'textStart+=0.1');
+          duration: 0.6,
+          ease: 'power2.out'
+        }, 'textStart+=0.2');
 
         tl.to(para, {
           opacity: 1,
-          duration: 0.3,
-          ease: 'power1.inOut'
-        }, 'textStart+=0.2');
+          duration: 0.6,
+          ease: 'power2.out'
+        }, 'textStart+=0.4');
 
         tl.to(cta, {
           opacity: 1,
-          duration: 0.3,
-          ease: 'power1.inOut'
-        }, 'textStart+=0.3');
+          duration: 0.6,
+          ease: 'power2.out'
+        }, 'textStart+=0.6');
 
-        tl.addLabel('end', 1.2);
+        tl.addLabel('end', 2.5);
 
       }, section);
 
@@ -287,7 +287,7 @@ export default function About() {
 
           {/* Center Content */}
           <div className="flex-1 text-center relative px-8 max-w-3xl mx-auto">
-            <p ref={taglineRef} className="font-lora text-xl text-[#BB7F2557] mb-3">
+            <p ref={taglineRef} className="font-lora text-xl text-[#BB7F25] mb-3">
               Welcome to Evara
             </p>
             <h2 ref={headingRef} className="font-cinzel-decorative text-4xl text-[#00223F] mb-6">

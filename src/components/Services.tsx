@@ -22,7 +22,7 @@ const ServicesSection: React.FC = () => {
   };
 
   return (
-    <section className="flex justify-between items-center bg-[#FFFBF1] min-h-screen relative overflow-hidden pt-20">
+    <section className="flex justify-between items-center bg-[#FFFBF1] min-h-screen relative overflow-hidden pt-20" id="services-section">
       {/* Left decorative image - simple fade in */}
       <motion.div
         initial={{ opacity: 0 }}
@@ -45,14 +45,14 @@ const ServicesSection: React.FC = () => {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.1, margin: "0px 0px -100px 0px" }}
         >
           <motion.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
             viewport={{ once: true }}
-            className="font-lora text-xl text-[#BB7F2557] mb-4"
+            className="font-lora text-xl text-[#BB7F25] mb-4"
           >
             Begin your royal journey
           </motion.p>
@@ -73,7 +73,7 @@ const ServicesSection: React.FC = () => {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.1, margin: "0px 0px -100px 0px" }}
         >
           <motion.div
             initial={{ opacity: 0 }}
@@ -88,19 +88,17 @@ const ServicesSection: React.FC = () => {
           </motion.div>
 
           <Link to="/services">
-  <motion.button
-    initial={{ opacity: 0 }}
-    whileInView={{ opacity: 1 }}
-    transition={{ duration: 0.8, delay: 0.5, ease: "easeOut" }}
-    viewport={{ once: true }}
-    whileHover={{ scale: 1.03 }}
-    whileTap={{ scale: 0.98 }}
-    className="font-cinzel group relative overflow-hidden bg-transparent border-b-2 border-[#BB7F25] text-[#BB7F25] py-3 px-2 font-medium text-xl transition-all duration-300 hover:text-black hover:px-4 rounded-sm"
-  >
-    <span className="relative z-10 font-cinzel">View Services</span>
-    <div className="absolute px-4 inset-0 bg-[#BB7F25] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-center" />
-  </motion.button>
-</Link>
+            <motion.button
+              initial={{ opacity: 0 }}
+              whileInView={{ opacity: 1 }}
+              transition={{ duration: 0.8, delay: 0.5, ease: "easeOut" }}
+              viewport={{ once: true }}
+              className="font-cinzel group relative overflow-hidden bg-transparent border-b-2 border-[#BB7F25] text-[#BB7F25] py-2 px-2 font-medium text-lg transition-all duration-300 hover:text-black hover:px-4 rounded-sm"
+            >
+              <span className="relative z-10 font-cinzel">View Services</span>
+              <div className="absolute px-4 inset-0 bg-[#BB7F25] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-center"></div>
+            </motion.button>
+          </Link>
         </motion.div>
       </div>
 
@@ -116,7 +114,7 @@ const ServicesSection: React.FC = () => {
               delay: getAnimationDelay(index), 
               ease: [0.25, 0.46, 0.45, 0.94]
             }}
-            viewport={{ once: true, amount: 0.2 }}
+            viewport={{ once: true, amount: 0.1, margin: "0px 0px -50px 0px" }}
             whileHover={{ 
               scale: 1.08,
               zIndex: 10,
